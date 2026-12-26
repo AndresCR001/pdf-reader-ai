@@ -36,7 +36,7 @@ pdf-reader-ai/
 │ ├── pdf_loader.py # PDF reading and chunking logic
 │ ├── chat_handler.py # Embedding, context search, OpenAI interaction
 │ ├── document.pdf # Target PDF file
-│ └── .env # API key
+│ └── .env.example # Template for .env (API key)
 ├── frontend/
 │ ├── index.html # Web UI
 │ ├── style.css # Styling
